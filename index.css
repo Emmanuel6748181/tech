@@ -1,0 +1,67 @@
+body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: white;
+    }
+    .btn-primary {
+      background-color: #00bcd4;
+      border: none;
+    }
+    .btn-outline-light {
+      color: white;
+      border-color: white;
+    }
+    .hero-section {
+      background: url('./1000251941.jpg') center/cover no-repeat;
+      color: white;
+      padding: 60px 20px;
+      height: 30rem;
+    }
+    .hero-section h1 span {
+      color: #00e0ff;
+    }
+    .stats-box {
+      background-color: #fff;
+      padding: 20px 0;
+    }
+    .feature-card {
+      background-color: #fff; 
+      border: 1px solid #d0d7de;
+      border-radius: 0.5rem;
+      padding: 20px;
+      height: 100%;
+    }
+    .security-section {
+      background-color: #e0f7fa;
+      padding: 60px 20px;
+    }
+    .security-section h4 {
+      color: #006064;
+    }
+    .security-img {
+      border-radius: 0.5rem;
+      max-width: 100%;
+      object-fit: cover;
+    }
+    .cta-download div {
+      cursor: pointer;
+      padding: 20px;
+      margin: 10px;
+      flex: 1;
+      text-align: center;
+      color: white;
+      border-radius: 0.5rem;
+    }
+    .cta-google { background: #333; }
+    .cta-app { background: #00bcd4; }
+    .newsletter {
+      background-color: #17a2b8;
+      border-radius: 1rem;
+      padding: 30px;
+      color: white;
+      margin: 40px 0;
+    }
+    .newsletter input[type="email"] {
+      wirdth: 100%;
+      max-width: 300px;
+      margin-right: 10px;
+    }
